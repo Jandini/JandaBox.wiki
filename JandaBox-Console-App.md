@@ -1,8 +1,6 @@
-## JandaBox Console App
-
 ConsoleBox .NET template provides solution for console application with dependency injection, logging, and configuration. Default logger is [Serilog](https://serilog.net). Use `--serilog false` parameter to switch to Microsoft console logger.
 
-##### Template Options
+#### Template Options
 
 - `--basic`  Create basic console application with minimal amount startup code. Default value is `false`.
 - `--serilog`  Use Serilog. Default value is `true`. 
@@ -20,7 +18,7 @@ ConsoleBox .NET template provides solution for console application with dependen
   ```
 
 
-##### Template features 
+#### Template features 
 
 - Repository Layout
   - The `src` and `bin` folders 
@@ -51,7 +49,7 @@ ConsoleBox .NET template provides solution for console application with dependen
 
 
 
-### Basic console application
+## Basic console application
 
 Create basic console application with Microsoft console logger
 
@@ -67,7 +65,7 @@ dotnet new consolebox -n Basic --simple
 
 
 
-### Default console application
+## Default console application
 
 Create console application with Serilog to console and file. 
 
