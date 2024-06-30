@@ -1,5 +1,3 @@
-## Useful Extensions
-
 A few useful extensions that not necessarily have to belong to the template. 
 
 #### Add file logger
